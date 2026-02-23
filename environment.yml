@@ -1,0 +1,13 @@
+name: mini-gpt
+channels:
+  - defaults
+dependencies:
+  - pip
+  - pip:
+      - torch
+      - numpy
+      - transformers
+      - datasets
+      - tiktoken
+      - wandb
+      - tqdm
